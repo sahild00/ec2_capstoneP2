@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Terraform S3 Website</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: Arial, sans-serif;
+      color: #232f3e;
+      background: linear-gradient(135deg, #14213d, #146eb4);
+    }
+
+    .card {
+      width: min(90%, 700px);
+      padding: 50px 35px;
+      text-align: center;
+      background: white;
+      border-radius: 18px;
+      box-shadow: 0 18px 45px rgba(0, 0, 0, 0.25);
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 8px 16px;
+      font-weight: bold;
+      background: #ff9900;
+      border-radius: 20px;
+    }
+
+    h1 {
+      color: #146eb4;
+    }
+
+    p {
+      color: #4b5563;
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    .success {
+      margin-top: 25px;
+      padding: 14px;
+      color: #166534;
+      font-weight: bold;
+      background: #dcfce7;
+      border: 1px solid #86efac;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+
+<body>
+  <main class="card">
+    <div class="badge">Amazon Web Services</div>
+
+    <h1>Terraform S3 Static Website</h1>
+
+    <p>
+      Project 2 was deployed successfully using Amazon S3 and Terraform.
+    </p>
+
+    <p>
+      Created by <strong>Sahil Dogra</strong>
+    </p>
+
+    <div class="success">
+      Static website hosting is working successfully.
+    </div>
+  </main>
+</body>
+</html>
